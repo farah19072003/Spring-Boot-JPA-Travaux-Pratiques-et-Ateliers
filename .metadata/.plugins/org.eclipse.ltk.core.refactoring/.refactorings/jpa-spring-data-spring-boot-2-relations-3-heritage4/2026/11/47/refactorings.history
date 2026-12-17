@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;logBack.xml&apos; to &apos;jpa-spring-boot-Thymeleaf/src/main/resources&apos;&#x0D;&#x0A;- Original project: &apos;jpa-spring-data-spring-boot-2-relations-3-heritage4&apos;&#x0D;&#x0A;- Destination element: &apos;jpa-spring-boot-Thymeleaf/src/main/resources&apos;&#x0D;&#x0A;- Original element: &apos;logBack.xml&apos;" description="Copy file" destination="=jpa-spring-boot-Thymeleaf/src\/main\/resources=/maven.pomderived=/true=/=/optional=/true=/" element1="src/main/resources/logBack.xml" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1795381605902" units="0" version="1.0"/>
+</session>

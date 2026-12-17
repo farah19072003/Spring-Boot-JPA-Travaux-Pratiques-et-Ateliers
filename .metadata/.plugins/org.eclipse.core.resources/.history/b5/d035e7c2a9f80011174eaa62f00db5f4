@@ -1,0 +1,28 @@
+package spring.jpa.repository;
+
+import java.util.Date;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import spring.jpa.model.Produit;
+
+public interface ProduitRepository extends JpaRepository<Produit, Long>{
+	Page<Produit> findByDesignationLike(String mc,Pageable pageable);
+	Page<Produit> findByDesignationLikeAndActif(String mc, boolean actif, Pageable pageable);
+	// Produits achetés entre deux dates
+	Page<Produit> findByDateAchatBetween(
+	         Date dateDebut, Date dateFin, Pageable pageable);
+
+	 // Produits achetés avant une date
+	Page<Produit> findByDateAchatBefore(
+	         Date date, Pageable pageable);
+
+	 // Produits achetés après une date
+	Page<Produit> findByDateAchatAfter(
+	         Date date, Pageable pageable);
+
+	 // Produits appartenant à une catégorie
+	Page<Produit> findByCategorie_Id(
+	         Long categorieId, Pageable pageable);
+}

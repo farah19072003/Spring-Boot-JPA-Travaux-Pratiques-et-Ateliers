@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy Project &apos;jpa-spring-boot&apos;" description="Copy Project &apos;jpa-spring-boot&apos;" destination="C:/Dev/Spring/workspace" element="/jpa-spring-boot" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="jpa-spring-data-spring-boot" stamp="1792840283277"/>
+</session>

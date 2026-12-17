@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=ioc/src&lt;dao{ICandidatDao.java[ICandidatDao" modifiers="513" timestamp="1790597843920"/>
+    <typeInfo handle="=ioc/src&lt;metier{ICandidatMetier.java[ICandidatMetier" modifiers="513" timestamp="1790597926835"/>
+    <typeInfo handle="=jpa-spring-data-spring-boot-2-relations/C:\/Dev\/outils\/Maven\/depot_local\/org\/springframework\/data\/spring-data-jpa\/4.1.1\/spring-data-jpa-4.1.1.jar=/maven.pomderived=/true=/=/maven.groupId=/org.springframework.data=/=/maven.artifactId=/spring-data-jpa=/=/maven.version=/4.1.1=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;org.springframework.data.jpa.repository(JpaRepository.class[JpaRepository" modifiers="1537" timestamp="1791846568935"/>
+    <typeInfo handle="=jpa-spring-data-spring-boot-2-relations-3-heritage1/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;spring.jpa.model{Personne.java[Personne" modifiers="1" timestamp="1794783179087"/>
+    <typeInfo handle="=jpaspring-boot-ServiceWeb-REST-Security-Partie-01-Stateful/C:\/Dev\/outils\/Maven\/depot_local\/org\/springframework\/spring-webmvc\/7.1.0\/spring-webmvc-7.1.0.jar=/maven.pomderived=/true=/=/maven.groupId=/org.springframework=/=/maven.artifactId=/spring-webmvc=/=/maven.version=/7.1.0=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;org.springframework.web.servlet.config.annotation(WebMvcConfigurer.class[WebMvcConfigurer" modifiers="1537" timestamp="1795380147904"/>
+    <typeInfo handle="=jpa-spring-boot/C:\/Program Files\/Java\/jdk-21.0.11\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/maven.pomderived=/true=/&lt;java.io(Serializable.class[Serializable" modifiers="1537" timestamp="1782942321508"/>
+</typeInfoHistroy>

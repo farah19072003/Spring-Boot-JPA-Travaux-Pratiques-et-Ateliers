@@ -1,0 +1,11 @@
+<!DOCTYPE html> 
+<html> 
+	<head> 
+		<meta charset="ISO-8859-1"> 
+		<title>Page d'accueil</title> 
+	</head> 
+	<body>    
+		<hr> Barre de navigation     <hr>    
+		<h1>BienVenue.......</h1>
+	</body> 
+</html> 

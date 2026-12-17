@@ -1,0 +1,5 @@
+package ws.rest;
+
+public class MainClient {
+
+}

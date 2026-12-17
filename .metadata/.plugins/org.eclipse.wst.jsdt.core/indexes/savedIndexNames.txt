@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+C:\Dev\Spring\workspace\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1832522182.index
+2149639188.index
+2429237598.index
+1562642516.index
+2727640607.index
+3057216387.index

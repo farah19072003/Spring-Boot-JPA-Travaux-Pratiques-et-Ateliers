@@ -1,0 +1,5 @@
+package spring.jpa.controller;
+
+public class ProduitRESTController {
+
+}
